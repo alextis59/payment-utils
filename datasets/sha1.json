@@ -1,0 +1,26 @@
+{
+  "url": "https://paymentcardtools.com/hashes/sha1",
+  "capturedAt": "2026-03-13T06:34:23.108Z",
+  "cases": [
+    {
+      "id": "text",
+      "inputs": {
+        "data": "PAYMENT CARD",
+        "mode": "text"
+      },
+      "outputs": {
+        "result": "b6e2c68111ab51e03e1fa6360bd7c1955be92895"
+      }
+    },
+    {
+      "id": "hex",
+      "inputs": {
+        "data": "4A53",
+        "mode": "hex"
+      },
+      "outputs": {
+        "result": "95f92b2f0cb530542d16d90a6c2af59e20759430"
+      }
+    }
+  ]
+}

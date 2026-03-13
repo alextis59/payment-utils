@@ -1,0 +1,56 @@
+{
+  "url": "https://paymentcardtools.com/arqc-calculators/mchip",
+  "capturedAt": "2026-03-13T06:34:56.266Z",
+  "cases": [
+    {
+      "id": "cvn16",
+      "inputs": {
+        "pan": "4111111111111111",
+        "panSequenceNumber": "0",
+        "amountAuthorized": "000000001234",
+        "amountOther": "000000000000",
+        "countryCode": "840",
+        "tvr": "8000048000",
+        "currencyCode": "840",
+        "transactionDate": "2025-03-15",
+        "transactionType": "00",
+        "unpredictableNumber": "1A2B3C4D",
+        "aip": "1234",
+        "atc": "001A",
+        "cvr": "1234567890AB",
+        "arpcResponseCode": "3030",
+        "version": "16",
+        "imk": "0123456789ABCDEFFEDCBA9876543210"
+      },
+      "outputs": {
+        "arqc": "FFEBEA6AABF50B2D",
+        "arpc": "C0372E53598B4714"
+      }
+    },
+    {
+      "id": "cvn20",
+      "inputs": {
+        "pan": "4000000000000002",
+        "panSequenceNumber": "0",
+        "amountAuthorized": "000000009999",
+        "amountOther": "000000000100",
+        "countryCode": "250",
+        "tvr": "A000000000",
+        "currencyCode": "978",
+        "transactionDate": "2025-12-31",
+        "transactionType": "20",
+        "unpredictableNumber": "89ABCDEF",
+        "aip": "0800",
+        "atc": "00FF",
+        "cvr": "A1B2C3D4E5F6",
+        "arpcResponseCode": "3031",
+        "version": "20",
+        "imk": "0123456789ABCDEFFEDCBA9876543210"
+      },
+      "outputs": {
+        "arqc": "B5123F0CD7A34186",
+        "arpc": "F3345966B3F5CB88"
+      }
+    }
+  ]
+}

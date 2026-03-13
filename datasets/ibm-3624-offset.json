@@ -1,0 +1,26 @@
+{
+  "url": "https://paymentcardtools.com/pin-verification/ibm-3624-offset",
+  "capturedAt": "2026-03-13T06:34:42.012Z",
+  "cases": [
+    {
+      "id": "length-4",
+      "inputs": {
+        "intermediatePin": "4321",
+        "customerSelectedPin": "1234"
+      },
+      "outputs": {
+        "result": "7913"
+      }
+    },
+    {
+      "id": "length-6",
+      "inputs": {
+        "intermediatePin": "987654",
+        "customerSelectedPin": "123456"
+      },
+      "outputs": {
+        "result": "246802"
+      }
+    }
+  ]
+}

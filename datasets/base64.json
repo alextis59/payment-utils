@@ -1,0 +1,28 @@
+{
+  "url": "https://paymentcardtools.com/basic-calculators/base64-calculator",
+  "capturedAt": "2026-03-13T06:34:21.370Z",
+  "cases": [
+    {
+      "id": "encode-text",
+      "inputs": {
+        "data": "PAYMENT CARD",
+        "operation": "encode",
+        "mode": "text"
+      },
+      "outputs": {
+        "result": "UEFZTUVOVCBDQVJE"
+      }
+    },
+    {
+      "id": "decode-hex",
+      "inputs": {
+        "data": "SlM=",
+        "operation": "decode",
+        "mode": "hex"
+      },
+      "outputs": {
+        "result": "4a53"
+      }
+    }
+  ]
+}

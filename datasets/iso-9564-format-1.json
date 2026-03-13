@@ -1,0 +1,24 @@
+{
+  "url": "https://paymentcardtools.com/pin-block-calculators/iso9564-format-1",
+  "capturedAt": "2026-03-13T06:34:36.906Z",
+  "cases": [
+    {
+      "id": "pin-1234",
+      "inputs": {
+        "pin": "1234"
+      },
+      "outputs": {
+        "result": "141234FFFFFFFFFF"
+      }
+    },
+    {
+      "id": "pin-987654",
+      "inputs": {
+        "pin": "987654"
+      },
+      "outputs": {
+        "result": "16987654FFFFFFFF"
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "url": "https://paymentcardtools.com/basic-calculators/des-calculator",
+  "capturedAt": "2026-03-13T06:34:15.880Z",
+  "cases": [
+    {
+      "id": "ecb-encrypt",
+      "inputs": {
+        "data": "0123456789ABCDEFF0E1D2C3B4A59687",
+        "key": "0123456789ABCDEFFEDCBA9876543210",
+        "operation": "encrypt",
+        "mode": "ecb",
+        "paddingMethod": 1
+      },
+      "outputs": {
+        "result": "1A4D672DCA6CB3358BB20294AB1E8C38"
+      }
+    },
+    {
+      "id": "cbc-encrypt-padding2",
+      "inputs": {
+        "data": "1234567890ABCDEF",
+        "key": "0123456789ABCDEFFEDCBA9876543210",
+        "operation": "encrypt",
+        "mode": "cbc",
+        "paddingMethod": 2,
+        "iv": "0001020304050607"
+      },
+      "outputs": {
+        "result": "188508514EEB60D2D9835EFA9BDB683D"
+      }
+    }
+  ]
+}

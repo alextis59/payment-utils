@@ -1,0 +1,32 @@
+{
+  "url": "https://paymentcardtools.com/card-security-values/dcvv-calculator",
+  "capturedAt": "2026-03-13T06:34:33.446Z",
+  "cases": [
+    {
+      "id": "default",
+      "inputs": {
+        "pan": "4111111111111111",
+        "expiry": "2512",
+        "serviceCode": "999",
+        "atc": "001A",
+        "mdk": "0123456789ABCDEFFEDCBA9876543210"
+      },
+      "outputs": {
+        "result": "315"
+      }
+    },
+    {
+      "id": "alternate",
+      "inputs": {
+        "pan": "4000000000000002",
+        "expiry": "2407",
+        "serviceCode": "201",
+        "atc": "00FF",
+        "mdk": "0123456789ABCDEFFEDCBA9876543210"
+      },
+      "outputs": {
+        "result": "801"
+      }
+    }
+  ]
+}

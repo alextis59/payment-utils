@@ -1,0 +1,26 @@
+{
+  "url": "https://paymentcardtools.com/luhn-algorithm",
+  "capturedAt": "2026-03-13T06:34:47.489Z",
+  "cases": [
+    {
+      "id": "invalid-pan-1",
+      "inputs": {
+        "pan": "4111111111111112",
+        "mode": "validate"
+      },
+      "outputs": {
+        "result": "Invalid, last digit must be 1"
+      }
+    },
+    {
+      "id": "invalid-pan-2",
+      "inputs": {
+        "pan": "4000000000000003",
+        "mode": "validate"
+      },
+      "outputs": {
+        "result": "Invalid, last digit must be 2"
+      }
+    }
+  ]
+}

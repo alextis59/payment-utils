@@ -1,0 +1,30 @@
+{
+  "url": "https://paymentcardtools.com/pin-verification/ibm-3624",
+  "capturedAt": "2026-03-13T06:34:40.290Z",
+  "cases": [
+    {
+      "id": "length-4",
+      "inputs": {
+        "pan": "4111111111111111",
+        "decimalizationTable": "0123456789012345",
+        "pinLength": "4",
+        "pdk": "0123456789ABCDEF"
+      },
+      "outputs": {
+        "result": "5015"
+      }
+    },
+    {
+      "id": "length-6",
+      "inputs": {
+        "pan": "4000000000000002",
+        "decimalizationTable": "9876543210987654",
+        "pinLength": "6",
+        "pdk": "0123456789ABCDEF"
+      },
+      "outputs": {
+        "result": "931566"
+      }
+    }
+  ]
+}

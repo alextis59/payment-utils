@@ -1,0 +1,28 @@
+{
+  "url": "https://paymentcardtools.com/emv-misc/mac-calculator",
+  "capturedAt": "2026-03-13T06:34:49.176Z",
+  "cases": [
+    {
+      "id": "padding1",
+      "inputs": {
+        "data": "0123456789ABCDEFFEDCBA9876543210",
+        "key": "0123456789ABCDEFFEDCBA9876543210",
+        "paddingMethod": 1
+      },
+      "outputs": {
+        "result": "8BBB6EB34CBFA206"
+      }
+    },
+    {
+      "id": "padding2",
+      "inputs": {
+        "data": "1234567890ABCDEF",
+        "key": "0123456789ABCDEFFEDCBA9876543210",
+        "paddingMethod": 2
+      },
+      "outputs": {
+        "result": "912476C111DB4238"
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "@alextis59/payment-utils",
+  "version": "0.1.0",
+  "description": "Algorithmic crypto and payment card tooling derived from paymentcardtools.com",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "datasets"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "url": "https://paymentcardtools.com/card-security-values/cvv-calculator",
+  "capturedAt": "2026-03-13T06:34:28.241Z",
+  "cases": [
+    {
+      "id": "cvc2",
+      "inputs": {
+        "pan": "4111111111111111",
+        "expiry": "2512",
+        "serviceCode": "000",
+        "cvkA": "0123456789ABCDEF",
+        "cvkB": "FEDCBA9876543210"
+      },
+      "outputs": {
+        "result": "765"
+      }
+    },
+    {
+      "id": "icvv",
+      "inputs": {
+        "pan": "4000000000000002",
+        "expiry": "1225",
+        "serviceCode": "999",
+        "cvkA": "0123456789ABCDEF",
+        "cvkB": "FEDCBA9876543210"
+      },
+      "outputs": {
+        "result": "927"
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "url": "https://paymentcardtools.com/card-security-values/spa-aav-cvc2",
+  "capturedAt": "2026-03-13T06:34:31.716Z",
+  "cases": [
+    {
+      "id": "attempted",
+      "inputs": {
+        "merchantName": "MERCHANT",
+        "pan": "4111111111111111",
+        "mode": "0",
+        "acsId": "8",
+        "authenticationMethod": "1",
+        "sequenceNumber": "0000001A",
+        "keyIndex": "0",
+        "key": "0123456789ABCDEFFEDCBA9876543210"
+      },
+      "outputs": {
+        "result": "hnRNJXmSw+BuCBAAAAAaBScAAAA="
+      }
+    },
+    {
+      "id": "authenticated",
+      "inputs": {
+        "merchantName": "SHOP",
+        "pan": "4000000000000002",
+        "mode": "1",
+        "acsId": "12",
+        "authenticationMethod": "2",
+        "sequenceNumber": "0000002B",
+        "keyIndex": "3",
+        "key": "0123456789ABCDEFFEDCBA9876543210"
+      },
+      "outputs": {
+        "result": "jPLhx/rVkb+BEiMAAAArBwcAAAA="
+      }
+    }
+  ]
+}

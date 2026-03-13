@@ -1,0 +1,32 @@
+{
+  "url": "https://paymentcardtools.com/emv-misc/udk-calculator",
+  "capturedAt": "2026-03-13T06:34:50.872Z",
+  "cases": [
+    {
+      "id": "option-a-odd",
+      "inputs": {
+        "masterKey": "0123456789ABCDEFFEDCBA9876543210",
+        "pan": "4111111111111111",
+        "panSequenceNumber": "00",
+        "method": "a",
+        "parity": "odd"
+      },
+      "outputs": {
+        "result": "31089464674C73EC851A6E0737029D19"
+      }
+    },
+    {
+      "id": "option-b-even",
+      "inputs": {
+        "masterKey": "0123456789ABCDEFFEDCBA9876543210",
+        "pan": "1234567890123456789",
+        "panSequenceNumber": "01",
+        "method": "b",
+        "parity": "even"
+      },
+      "outputs": {
+        "result": "BB392E7EDB3C39FC1DE430358D9FED24"
+      }
+    }
+  ]
+}

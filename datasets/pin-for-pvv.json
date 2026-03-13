@@ -1,0 +1,30 @@
+{
+  "url": "https://paymentcardtools.com/pin-extract/pin-for-pvv",
+  "capturedAt": "2026-03-13T06:34:45.522Z",
+  "cases": [
+    {
+      "id": "pvv-case-1",
+      "inputs": {
+        "pvv": "9464",
+        "pan": "4111111111111111",
+        "pvki": "1",
+        "pvk": "0123456789ABCDEFFEDCBA9876543210"
+      },
+      "outputs": {
+        "result": "1234; 7902"
+      }
+    },
+    {
+      "id": "pvv-case-2",
+      "inputs": {
+        "pvv": "2289",
+        "pan": "4000000000000002",
+        "pvki": "2",
+        "pvk": "0123456789ABCDEFFEDCBA9876543210"
+      },
+      "outputs": {
+        "result": "9876"
+      }
+    }
+  ]
+}

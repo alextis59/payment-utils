@@ -1,0 +1,30 @@
+{
+  "url": "https://paymentcardtools.com/hashes/hmac",
+  "capturedAt": "2026-03-13T06:34:26.523Z",
+  "cases": [
+    {
+      "id": "sha1-text",
+      "inputs": {
+        "data": "PAYMENT CARD",
+        "key": "31323334353637383930414243444546",
+        "algorithm": "sha1",
+        "mode": "text"
+      },
+      "outputs": {
+        "result": "6a3a9eef650d9b49d5061a6f66bf3e87d04a95ee"
+      }
+    },
+    {
+      "id": "sha256-hex",
+      "inputs": {
+        "data": "4A53",
+        "key": "00112233445566778899AABBCCDDEEFF",
+        "algorithm": "sha256",
+        "mode": "hex"
+      },
+      "outputs": {
+        "result": "7cc55dc06a544283d765dcb9e63090fee6528bc632128ffd76b1a32be640948c"
+      }
+    }
+  ]
+}

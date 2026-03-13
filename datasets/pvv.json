@@ -1,0 +1,30 @@
+{
+  "url": "https://paymentcardtools.com/pin-verification/visa-pvv",
+  "capturedAt": "2026-03-13T06:34:38.582Z",
+  "cases": [
+    {
+      "id": "pin-1234",
+      "inputs": {
+        "pan": "4111111111111111",
+        "pin": "1234",
+        "pvki": "1",
+        "pvk": "0123456789ABCDEFFEDCBA9876543210"
+      },
+      "outputs": {
+        "result": "9464"
+      }
+    },
+    {
+      "id": "pin-9876",
+      "inputs": {
+        "pan": "4000000000000002",
+        "pin": "9876",
+        "pvki": "2",
+        "pvk": "0123456789ABCDEFFEDCBA9876543210"
+      },
+      "outputs": {
+        "result": "2289"
+      }
+    }
+  ]
+}

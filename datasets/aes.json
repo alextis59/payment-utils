@@ -1,0 +1,33 @@
+{
+  "url": "https://paymentcardtools.com/basic-calculators/aes-calculator",
+  "capturedAt": "2026-03-13T06:34:17.851Z",
+  "cases": [
+    {
+      "id": "ecb-encrypt",
+      "inputs": {
+        "data": "00112233445566778899AABBCCDDEEFF",
+        "key": "000102030405060708090A0B0C0D0E0F",
+        "operation": "encrypt",
+        "mode": "ecb",
+        "paddingMethod": 1
+      },
+      "outputs": {
+        "result": "69C4E0D86A7B0430D8CDB78070B4C55A"
+      }
+    },
+    {
+      "id": "cbc-encrypt-padding2",
+      "inputs": {
+        "data": "0011223344556677",
+        "key": "000102030405060708090A0B0C0D0E0F",
+        "operation": "encrypt",
+        "mode": "cbc",
+        "paddingMethod": 2,
+        "iv": "0F0E0D0C0B0A09080706050403020100"
+      },
+      "outputs": {
+        "result": "E3B2BBA8C4B05DF99BB6593FB5F403D2"
+      }
+    }
+  ]
+}

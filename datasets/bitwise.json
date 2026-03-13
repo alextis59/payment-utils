@@ -1,0 +1,27 @@
+{
+  "url": "https://paymentcardtools.com/basic-calculators/bitwise-calculator",
+  "capturedAt": "2026-03-13T06:34:19.641Z",
+  "cases": [
+    {
+      "id": "xor",
+      "inputs": {
+        "operation": "xor",
+        "dataA": "1234ABCD",
+        "dataB": "FEDC4321"
+      },
+      "outputs": {
+        "result": "ECE8E8EC"
+      }
+    },
+    {
+      "id": "not",
+      "inputs": {
+        "operation": "not",
+        "dataA": "0F0F0F0F"
+      },
+      "outputs": {
+        "result": "F0F0F0F0"
+      }
+    }
+  ]
+}

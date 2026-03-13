@@ -1,0 +1,28 @@
+{
+  "url": "https://paymentcardtools.com/pin-extract/pin-from-pinblock",
+  "capturedAt": "2026-03-13T06:34:43.768Z",
+  "cases": [
+    {
+      "id": "format0-case-1",
+      "inputs": {
+        "pinBlock": "041225EEEEEEEEEE",
+        "pan": "4111111111111111",
+        "pek": ""
+      },
+      "outputs": {
+        "result": "1234"
+      }
+    },
+    {
+      "id": "format0-case-2",
+      "inputs": {
+        "pinBlock": "06987654FFFFFFFF",
+        "pan": "4000000000000002",
+        "pek": ""
+      },
+      "outputs": {
+        "result": "987654"
+      }
+    }
+  ]
+}

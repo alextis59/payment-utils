@@ -1,0 +1,46 @@
+{
+  "url": "https://paymentcardtools.com/card-security-values/cavv-calculator",
+  "capturedAt": "2026-03-13T06:34:29.957Z",
+  "cases": [
+    {
+      "id": "default",
+      "inputs": {
+        "pan": "4111111111111111",
+        "authenticationResultsCode": "0",
+        "authenticationMethod": "00",
+        "keySet": "01",
+        "eci": "05",
+        "seed": "1A2B",
+        "transactionDate": "2025-03-15",
+        "amount": "000000001234",
+        "currencyCode": "840",
+        "protocolVersion": "4",
+        "key": "0123456789ABCDEFFEDCBA9876543210"
+      },
+      "outputs": {
+        "hex": "00000105671A2B00000004d28400747400000000",
+        "base64": "AAABBWcaKwAAAATShAB0dAAAAAA="
+      }
+    },
+    {
+      "id": "attempt",
+      "inputs": {
+        "pan": "4000000000000002",
+        "authenticationResultsCode": "7",
+        "authenticationMethod": "11",
+        "keySet": "10",
+        "eci": "06",
+        "seed": "00FF",
+        "transactionDate": "2025-12-31",
+        "amount": "000000009999",
+        "currencyCode": "978",
+        "protocolVersion": "5",
+        "key": "0123456789ABCDEFFEDCBA9876543210"
+      },
+      "outputs": {
+        "hex": "071110027100FF000000270f9783657500000000",
+        "base64": "BxEQAnEA/wAAACcPl4NldQAAAAA="
+      }
+    }
+  ]
+}
