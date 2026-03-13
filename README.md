@@ -1,4 +1,4 @@
-# `@alextis59/payment-utils`
+# `payment-utils`
 
 Algorithmic crypto and payment-card utilities derived from the browser-side logic used by `paymentcardtools.com`.
 
@@ -18,7 +18,7 @@ It does not aim to ship the original website UI, static lookup tables, or CLI wr
 ## Install
 
 ```bash
-npm install @alextis59/payment-utils
+npm install payment-utils
 ```
 
 ## Usage
@@ -31,7 +31,7 @@ import {
   calculateVisaPvv,
   runDesCalculator,
   validateLuhnPan,
-} from "@alextis59/payment-utils";
+} from "payment-utils";
 
 const cvv = calculateCvv({
   pan: "4761739001010010",
